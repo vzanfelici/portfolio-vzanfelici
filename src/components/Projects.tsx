@@ -52,7 +52,7 @@ const projects = [
     company: "JN Moura",
   },
   {
-    title: "ChatBOT v1",
+    title: "Flow4Bot & Flow4Chat",
     description: "Customer service chatbot integrated with WhatsApp and Znuny/OTRS.",
     contribution: "Customized client flows, integrated with ITSM Znuny/OTRS, and developed new platform features.",
     type: "Backend/Web",
@@ -63,7 +63,7 @@ const projects = [
     company: "ServiceUP",
   },
   {
-    title: "ChatBOT v2",
+    title: "ChatBot ServiceUP",
     description: "Advanced customer service system integrated with Chatwoot, Typebot, WhatsApp, and Znuny/OTRS.",
     contribution: "Handled complex flow customizations, integrated with ITSM Znuny/OTRS, and developed new platform features.",
     type: "Backend",
